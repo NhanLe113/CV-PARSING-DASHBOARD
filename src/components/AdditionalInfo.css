@@ -1,0 +1,142 @@
+.section-card {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  }
+  
+  .section-title {
+    color: #2c3e50;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f1f2f6;
+  }
+  
+  .info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 20px 0 40px;
+  }
+  
+  .info-category h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #2c3e50;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+  
+  .info-icon {
+    color: #3498db;
+  }
+  
+  .language-tags {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .language-tag {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1976d2;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 2px solid #bbdefb;
+    transition: all 0.3s;
+  }
+  
+  .language-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(25, 118, 210, 0.2);
+  }
+  
+  .links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .link-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #3498db;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s;
+  }
+  
+  .link-item:hover {
+    background: #e3f2fd;
+    border-color: #3498db;
+    transform: translateX(5px);
+    text-decoration: none;
+  }
+  
+  .link-icon {
+    font-size: 18px;
+    color: #3498db;
+  }
+  
+  .link-text {
+    flex: 1;
+  }
+  
+  .actions-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-top: 2px solid #f1f2f6;
+    padding-top: 25px;
+    margin-top: 20px;
+  }
+  
+  .logout-btn, .discard-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .logout-btn {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+  }
+  
+  .logout-btn:hover {
+    background: linear-gradient(135deg, #34495e, #2c3e50);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(44, 62, 80, 0.3);
+  }
+  
+  .discard-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+  }
+  
+  .discard-btn:hover {
+    background: linear-gradient(135deg, #c0392b, #a93226);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+  }

@@ -1,23 +1,31 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import Header from './components/Header';
+import ParsingResult from './components/ParsingResult';
+import SkillsSection from './components/SkillsSection';
+import CertificatesSection from './components/CertificatesSection';
+import ExperienceSection from './components/ExperienceSection';
+import EducationSection from './components/EducationSection';
+import AdditionalInfo from './components/AdditionalInfo';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <div className="container">
+        <ParsingResult />
+        <div className="content-grid">
+          <div className="main-content">
+            <SkillsSection />
+            <CertificatesSection />
+            <ExperienceSection />
+          </div>
+          <div className="sidebar">
+            <EducationSection />
+            <AdditionalInfo />
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
